@@ -712,9 +712,11 @@ step, no bundler, no static-file mount to keep in sync. Edit it and rebuild.
 
 ## Compatibility
 
-Developed against New API `v1.0.0-rc.24`. The parser keys off log line formats
-rather than internal APIs, so it should tolerate minor version drift; a format
-change in New API's logging would need a parser update.
+Developed against New API `v1.0.0-rc.24` and run in production from
+`v1.0.0-rc.33` through `v1.0.0-rc.52` (the combined image's default base). The
+parser keys off log line formats rather than internal APIs, so it should
+tolerate minor version drift; a format change in New API's logging would need a
+parser update.
 
 ## License
 

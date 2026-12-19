@@ -9,4 +9,5 @@
 - [x] [P2] 升级 `Dockerfile.combined` 默认官方上游 `calciumion/new-api` 标签 — 当前仍停在 `v1.0.0-rc.33`，避免本地无参构建落到过旧基座镜像（出处：`Dockerfile.combined:12`）
   - 已完成：0c557c3 把默认值改成 `ghcr.io/noir017/new-api:v1.0.0-rc.52-cachefix`，和 release.yml 的默认基座一致（不再用官方 `calciumion/new-api`）
 - [ ] [P2]（待定）评估 `cached_tokens`/`reasoning_tokens` 入索引及 `cache_control` 漂移去重 — 涉及全量 reindex 成本，待拍板（出处：历史设计记录）
-- [ ] [P2] 更新 README 里的兼容版本说明 — 还写着「Developed against New API `v1.0.0-rc.24`」，默认基座已是 rc.52；改成实际验证过的版本范围（出处：`README.md:715`、0c557c3）
+- [x] [P2] 更新 README 里的兼容版本说明 — 还写着「Developed against New API `v1.0.0-rc.24`」，默认基座已是 rc.52；改成实际验证过的版本范围（出处：`README.md:715`、0c557c3）
+  - 已完成：改成「rc.24 开发、生产跑过 rc.33 到 rc.52」
