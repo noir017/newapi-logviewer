@@ -4,7 +4,7 @@
 # BUILDER is overridable because the alpine variant is not reachable from every
 # network; any golang image works:
 #   docker build --build-arg BUILDER=golang:latest -t newapi-logviewer .
-ARG BUILDER=golang:1.24-alpine
+ARG BUILDER=golang:1.27-alpine
 FROM ${BUILDER} AS build
 WORKDIR /src
 COPY go.mod ./

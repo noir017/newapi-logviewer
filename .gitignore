@@ -24,3 +24,6 @@ probe*.js
 height*.js
 shot*.js
 cards*.png
+
+# git worktrees
+.worktrees/

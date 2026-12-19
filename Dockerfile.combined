@@ -10,7 +10,7 @@
 # Pin the upstream tag rather than tracking :latest, so a rebuild does not
 # silently move New API versions underneath you.
 ARG NEWAPI_IMAGE=ghcr.io/noir017/new-api:v1.0.0-rc.52-cachefix
-ARG BUILDER=golang:1.24-alpine
+ARG BUILDER=golang:1.27-alpine
 
 FROM ${BUILDER} AS build
 WORKDIR /src
